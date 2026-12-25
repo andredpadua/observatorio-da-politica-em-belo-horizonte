@@ -1,0 +1,15 @@
+{
+ "nome": "Observatório da Política em Belo Horizonte",
+ "url": "https://andredpadua.github.io/observatorio-da-politica-em-belo-horizonte/",
+ "de": "de Belo Horizonte",
+ "dados": "CIDADE",
+ "materia": "https://sapl.belohorizonte.mg.leg.br/materia/",
+ "veto": "do prefeito",
+ "retirar": true,
+ "ilustracao": "Ilustração de Belo Horizonte",
+ "escuro": [
+  696,
+  912
+ ],
+ "largura": 1200
+}
