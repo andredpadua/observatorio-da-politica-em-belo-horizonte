@@ -332,7 +332,7 @@
   "edicao": {
    "tag": "Demandas da população",
    "titulo": "Quatro bairros ficam sem água no Natal mais quente em dez anos",
-   "resumo": "Céu Azul, Conjunto São Francisco de Assis, Dandara Trevo e Trevo tiveram o abastecimento interrompido. A Copasa culpa a falta de energia. A Cemig diz que não registrou queda de luz ligada ao problema.",
+   "resumo": "Céu Azul, Conjunto São Francisco de Assis, Dandara Trevo e Trevo tiveram o abastecimento interrompido. A lista de possíveis falhas subiu depois para 12 bairros, com Serra, Mangabeiras e Alto Vera Cruz, segundo o Estado de Minas. A Copasa culpa a falta de energia e o consumo alto. A Cemig diz que não registrou queda de luz ligada ao problema.",
    "angulo": "As duas empresas dão versões opostas. Quem ficou sem água deve anotar o protocolo da reclamação.",
    "fonte": "O Tempo",
    "url": "https://www.otempo.com.br/cidades/2026/12/25/falta-de-agua-atinge-bh-e-ribeirao-das-neves-no-natal-saiba-quais",
@@ -451,5 +451,57 @@
   },
   "fatos": [],
   "previa": "1-sgxz6m"
+ },
+ {
+  "endereco": "secretario-de-fazenda-troca-bh-pelo-estado-e-deixa-vaga-aberta",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Secretário de Fazenda troca BH pelo Estado e deixa vaga aberta",
+   "resumo": "Pedro Meneguetti aceitou o convite do governador eleito, Cleitinho Azevedo (Republicanos), que toma posse em 6 de janeiro. O prefeito Álvaro Damião (União) disse que ainda avalia nomes. Pela estrutura atual, a adjunta Valéria Delgado responde pela pasta na ausência dele.",
+   "angulo": "O orçamento de 2027 já prevê gastar R$ 752 milhões a mais do que arrecadar. Quem assumir a Fazenda começa com essa conta.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/26/pbh-deve-iniciar-2027-sem-secretario-de-fazenda-apos-titular-aceitar-convite-de-cleitinho",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-06",
+    "texto": "Posse do governador Cleitinho Azevedo, que leva o secretário de Fazenda de BH para o Estado.",
+    "url": "https://www.otempo.com.br/politica/2026/12/26/pbh-deve-iniciar-2027-sem-secretario-de-fazenda-apos-titular-aceitar-convite-de-cleitinho"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-26",
+    "texto": "Fazenda sem titular definido para 2027",
+    "url": "https://www.otempo.com.br/politica/2026/12/26/pbh-deve-iniciar-2027-sem-secretario-de-fazenda-apos-titular-aceitar-convite-de-cleitinho"
+   }
+  ],
+  "previa": "1-lhpjj5"
+ },
+ {
+  "endereco": "nova-mesa-da-camara-toma-posse-na-sexta-as-14h",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Nova Mesa da Câmara toma posse na sexta, às 14h",
+   "resumo": "Diego Sanches (Solidariedade) assume a presidência para 2027 e 2028. Helinho da Farmácia (PSD) e Janaína Cardoso (União) são os vices. Loíde Gonçalves (MDB), Cláudio do Mundo Novo (PL) e Edmar Branco (PCdoB) ficam nas secretarias.",
+   "angulo": "Sanches foi vice-líder do governo até novembro. As CPIs da Educação e das Emendas, que começam em fevereiro, têm maioria de oposição ao prefeito, segundo O Tempo.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/26/mesa-diretora-da-camara-sera-empossada-na-proxima-semana-em-meio-ao-avanco-de-cpis-contra-damiao",
+   "data": "2026-12-26"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Diego Sanches (Solidariedade) e a nova Mesa Diretora tomam posse na Câmara, às 14h. Passagem das alimentadoras cai para R$ 3.",
+    "url": "https://www.otempo.com.br/politica/2026/12/26/mesa-diretora-da-camara-sera-empossada-na-proxima-semana-em-meio-ao-avanco-de-cpis-contra-damiao"
+   }
+  ],
+  "previa": "1-1hrl563"
  }
 ]
