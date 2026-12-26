@@ -273,5 +273,183 @@
   },
   "previa": "1-1jj5m4f",
   "fatos": []
+ },
+ {
+  "endereco": "tce-mg-suspende-compra-de-semaforos-inteligentes",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "TCE-MG suspende compra de semáforos inteligentes",
+   "resumo": "O conselheiro Alencar da Silveira Jr. parou o Pregão 90.039/2026, da Prodabel, depois de uma denúncia que corre em sigilo. Para ele, o edital não deixa claro o que está sendo contratado. A empresa afirma que seguiu a lei e já respondeu ao Tribunal.",
+   "angulo": "A decisão é provisória e ainda passa pelos outros conselheiros. Até lá, a troca dos semáforos fica sem data.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/gerais/2026/12/7559016-tce-mg-barra-licitacao-para-modernizar-semaforos-em-belo-horizonte.html",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Licitação dos semáforos suspensa",
+    "url": "https://www.em.com.br/gerais/2026/12/7559016-tce-mg-barra-licitacao-para-modernizar-semaforos-em-belo-horizonte.html"
+   }
+  ],
+  "previa": "1-yh7zfs"
+ },
+ {
+  "endereco": "onibus-rodam-com-horario-de-ferias-de-segunda-ate-29-de-janeiro",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus rodam com horário de férias de segunda até 29 de janeiro",
+   "resumo": "A mudança vale nos dias úteis, nas linhas convencionais e suplementares. A oferta cai cerca de 7,6%, e a Prefeitura espera 12% menos passageiros.",
+   "angulo": "Vale conferir o horário da linha antes de sair: o quadro está em portalsumob.pbh.gov.br/quadrodehorario.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/24/onibus-de-bh-passam-a-circular-com-horario-de-ferias-a-partir-de-segunda-28-alerta-prefeitura",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-28",
+    "texto": "Ônibus passam ao horário de férias nos dias úteis, até 29 de janeiro. Volta a vacinação contra mpox para grupos prioritários.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/24/onibus-de-bh-passam-a-circular-com-horario-de-ferias-a-partir-de-segunda-28-alerta-prefeitura"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-24",
+    "texto": "Horário de férias nos ônibus",
+    "url": "https://www.otempo.com.br/cidades/2026/12/24/onibus-de-bh-passam-a-circular-com-horario-de-ferias-a-partir-de-segunda-28-alerta-prefeitura"
+   }
+  ],
+  "previa": "1-198x6ax"
+ },
+ {
+  "endereco": "quatro-bairros-ficam-sem-agua-no-natal-mais-quente-em-dez-anos",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Quatro bairros ficam sem água no Natal mais quente em dez anos",
+   "resumo": "Céu Azul, Conjunto São Francisco de Assis, Dandara Trevo e Trevo tiveram o abastecimento interrompido. A Copasa culpa a falta de energia. A Cemig diz que não registrou queda de luz ligada ao problema.",
+   "angulo": "As duas empresas dão versões opostas. Quem ficou sem água deve anotar o protocolo da reclamação.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/25/falta-de-agua-atinge-bh-e-ribeirao-das-neves-no-natal-saiba-quais",
+   "data": "2026-12-25"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1h6zk6x"
+ },
+ {
+  "endereco": "vacina-contra-mpox-volta-na-segunda-com-83-frascos",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Vacina contra mpox volta na segunda, com 83 frascos",
+   "resumo": "A primeira etapa atende pessoas com HIV e defesa mais baixa (CD4 abaixo de 200). Em 7 de janeiro entram as demais pessoas com HIV, usuários de PrEP e profissionais de laboratório.",
+   "angulo": "São cinco pontos de vacinação, cada um para um público, enquanto houver dose. Quem não se trata no local precisa de relatório médico.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/bh/bh-retoma-vacinacao-contra-mpox-na-segunda-feira-28-veja-quem-pode-receber/",
+   "data": "2026-12-25"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-07",
+    "texto": "Vacina contra mpox é ampliada para todas as pessoas com HIV, usuários de PrEP e profissionais de laboratório.",
+    "url": "https://bhaz.com.br/noticias/bh/bh-retoma-vacinacao-contra-mpox-na-segunda-feira-28-veja-quem-pode-receber/"
+   }
+  ],
+  "previa": "1-1enmo83"
+ },
+ {
+  "endereco": "deputada-pede-que-tce-mg-barre-acordo-com-empresas-de-onibus",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Deputada pede que TCE-MG barre acordo com empresas de ônibus",
+   "resumo": "Bella Gonçalves (PT) quer impedir que a Prefeitura feche acordo sobre perdas alegadas pelas concessionárias antes de publicar os estudos. Ela também questiona dois contratos de consultoria, de R$ 325 mil e R$ 260 mil.",
+   "angulo": "O pedido não significa irregularidade reconhecida: o Tribunal ainda vai analisar. Os contratos dos ônibus são de 2008 e terminam em 2028.",
+   "fonte": "BH 24 Horas",
+   "url": "https://bh24horas.com.br/grande-bh/belo-horizonte/bella-goncalves-pede-ao-tce-mg-suspensao-de-acordo-entre-pbh-e-empresas-de-onibus/",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-199dmla"
+ },
+ {
+  "endereco": "upa-centro-sul-mantem-r-3-6-milhoes-por-ano-da-uniao",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "UPA Centro-Sul mantém R$ 3,6 milhões por ano da União",
+   "resumo": "A Portaria 12.877 do Ministério da Saúde renovou a qualificação da unidade por três anos.",
+   "angulo": "É dinheiro de custeio, usado no dia a dia da unidade.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/24/ministerio-da-saude-renova-qualificacao-de-upa-em-belo-horizonte",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-1jzx7m5"
+ },
+ {
+  "endereco": "camara-aprova-172-projetos-no-ano-150-deles-de-vereadores",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Câmara aprova 172 projetos no ano, 150 deles de vereadores",
+   "resumo": "Foram 376 votações até 21/12, com 12 rejeições. Outros 83 projetos passaram só no primeiro turno.",
+   "angulo": "Quantidade não mede efeito na rua. O que passou só em primeiro turno ainda precisa de nova votação em 2027.",
+   "fonte": "Rede 98",
+   "url": "https://rede98.com.br/noticias/politica/camara-de-bh-aprovou-172-projetos-de-lei-em-2026-87-sao-de-autoria-da-casa/",
+   "data": "2026-12-24",
+   "img": "https://98site-assets.s3.amazonaws.com/wp-content/uploads/2026/12/23231245/FotoJet-19-1.jpg",
+   "credito": "Cristina Medeiros/CMBH"
+  },
+  "edicao_de": "2026-12-26",
+  "fatos": [],
+  "previa": "1-2kmxl7"
+ },
+ {
+  "endereco": "oito-projetos-sobre-calor-e-areas-verdes-esperam-o-segundo-turno",
+  "publicada": "2026-12-26",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Oito projetos sobre calor e áreas verdes esperam o segundo turno",
+   "resumo": "Um deles, de Bruno Pedralva (PT), prevê climatizar os prédios públicos. A climatização das escolas municipais já é lei desde abril.",
+   "angulo": "Com alerta de onda de calor na cidade, a votação só pode ser retomada depois do recesso.",
+   "fonte": "Rede 98",
+   "url": "https://rede98.com.br/noticias/politica/sob-alerta-de-onda-de-calor-bh-tem-oito-projetos-sobre-climatizacao-e-areas-verdes-a-espera-de-aprovacao-definitiva/",
+   "data": "2026-12-25"
+  },
+  "edicao_de": "2026-12-26",
+  "situacao": {
+   "projeto": "Climatização dos prédios públicos (PL 637/2026)",
+   "texto": "Aprovado em primeiro turno em 11/11; falta o segundo",
+   "data": "2026-12-25"
+  },
+  "fatos": [],
+  "previa": "1-1w14tyr"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-851-milhoes-em-compras-63-em-limpeza-urbana",
+  "publicada": "2026-12-26",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 851 milhões em compras, 63% em limpeza urbana",
+   "resumo": "Foram 109 licitações e contratações de 6/11 a 26/12. A maior é a coleta de lixo domiciliar, com teto de R$ 485,4 milhões em três lotes e propostas até 5 de janeiro.",
+   "porque": "É o contrato que toca todas as casas da cidade. Até ele ser assinado, a SLU usa um contrato emergencial de R$ 45,7 milhões.",
+   "doc": "Compras da SLU no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=16673998000125",
+   "docs": [],
+   "data": "2026-12-26"
+  },
+  "fatos": [],
+  "previa": "1-sgxz6m"
  }
 ]
