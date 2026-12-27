@@ -503,5 +503,137 @@
    }
   ],
   "previa": "1-1hrl563"
+ },
+ {
+  "endereco": "deposito-queimado-no-padre-eustaquio-pode-desabar",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Depósito queimado no Padre Eustáquio pode desabar",
+   "resumo": "O telhado caiu, e a Defesa Civil vê risco iminente de queda da fachada e das paredes, na Rua Perdizes, 316. Cerca de 250 motos elétricas foram atingidas no sábado. Dois imóveis da Rua Três Pontas têm áreas isoladas.",
+   "angulo": "A suspeita inicial dos bombeiros é de que o fogo começou em uma bateria de lítio. O isolamento cabe aos donos dos imóveis, que foram notificados.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/26/incendio-no-padre-eustaquio-vistoria-aponta-risco-de-desabamento-e-danos-em-imoveis-vizinhos",
+   "data": "2026-12-26",
+   "img": "https://www.otempo.com.br/content/dam/otempo/editorias/cidades/2026/12/26/cidades-incendio_bh-padre-eustaquio-1798319301.jpg",
+   "credito": "O Tempo"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-1kuzizw"
+ },
+ {
+  "endereco": "alerta-de-calor-vai-ate-terca-feira",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta de calor vai até terça-feira",
+   "resumo": "A Defesa Civil prevê tardes de 35°C ou mais, com risco muito alto. Tontura, fraqueza, dor de cabeça forte e falta de ar são sinais para procurar atendimento.",
+   "angulo": "Crianças, idosos, gestantes e doentes crônicos precisam de mais água e menos sol nas horas mais quentes.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/bh/bh-tem-alerta-de-risco-muito-alto-para-onda-de-calor-ate-terca-feira/",
+   "data": "2026-12-26",
+   "img": "https://bhaz.com.br/api/assets/63548bba-c39f-4484-b881-702bfe15e5ec/v/960.webp/",
+   "credito": "BHAZ"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-29",
+    "texto": "Fim previsto do alerta de calor da Defesa Civil.",
+    "url": "https://bhaz.com.br/noticias/bh/bh-tem-alerta-de-risco-muito-alto-para-onda-de-calor-ate-terca-feira/"
+   }
+  ],
+  "previa": "1-1n9whct"
+ },
+ {
+  "endereco": "camara-devolve-r-145-6-milhoes-no-ano-sem-cerimonia",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Câmara devolve R$ 145,6 milhões no ano, sem cerimônia",
+   "resumo": "O valor supera em R$ 7,6 milhões o de 2025. O presidente Juliano Lopes (Podemos) não fez a entrega simbólica do cheque ao prefeito Álvaro Damião (União), com quem está em atrito.",
+   "angulo": "A devolução é dinheiro do orçamento da Câmara que sobrou. A partir de sexta, quem comanda a Casa é Diego Sanches (Solidariedade), aliado do prefeito.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/24/juliano-lopes-nao-realiza-entrega-de-cheque-simbolico-a-prefeitura-de-bh-em-meio-a-atrito-com-damiao",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-10076et"
+ },
+ {
+  "endereco": "reinaldinho-sera-vice-lider-do-prefeito-na-camara",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Reinaldinho será vice-líder do prefeito na Câmara",
+   "resumo": "O vereador do PSDB entra no lugar de Diego Sanches (Solidariedade), que assume a presidência da Casa em janeiro. Bruno Miranda (PDT) deve seguir como líder.",
+   "angulo": "Ele chegou à Câmara há menos de dois meses, na vaga de Leonardo Ângelo (Cidadania), que foi cassado. Antes, trabalhava na Prefeitura.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/22/damiao-escolhe-vereador-do-psdb-como-novo-vice-lider-de-governo-na-camara",
+   "data": "2026-12-22",
+   "img": "https://www.otempo.com.br/content/dam/otempo/editorias/pol%C3%ADtica/2026/12/22/pol%C3%ADtica-alvaro_damiao-camara_de_belo_horizonte-cpi-1797964576.jpeg",
+   "credito": "O Tempo"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-o2mp11"
+ },
+ {
+  "endereco": "carteira-municipal-pode-dispensar-laudo-de-pessoa-com-deficiencia",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Carteira municipal pode dispensar laudo de pessoa com deficiência",
+   "resumo": "A Lei 12.182, em vigor desde novembro, criou a identificação aceita em órgãos públicos, escolas, saúde e transporte. Outra lei do ano, a 12.110, permite coletar sangue em casa de pessoas com autismo.",
+   "angulo": "São quase 20 leis de 2026 sobre inclusão. O efeito depende de a Prefeitura emitir o documento e montar as equipes.",
+   "fonte": "Câmara de BH",
+   "url": "https://www.cmbh.mg.gov.br/comunica%C3%A7%C3%A3o/not%C3%ADcias/2026/12/leis-diminuem-burocracia-e-ampliam-direitos-de-pessoas-com-defici%C3%AAncia",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [],
+  "previa": "1-60nk6i"
+ },
+ {
+  "endereco": "obra-em-dois-corregos-tera-r-6-1-milhoes-para-trabalho",
+  "publicada": "2026-12-27",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Obra em dois córregos terá R$ 6,1 milhões para trabalho com moradores",
+   "resumo": "A licitação contrata a equipe que vai acompanhar as famílias nas obras de saneamento dos córregos Terra Vermelha e Toucinheiro. As propostas vão até 28 de janeiro.",
+   "angulo": "O valor é o teto do edital. A escolha será por técnica e preço, e não só pelo menor valor.",
+   "fonte": "Compras públicas (PNCP)",
+   "url": "https://pncp.gov.br/app/editais/18715383000140/2026/939",
+   "data": "2026-11-26"
+  },
+  "edicao_de": "2026-12-27",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-28",
+    "texto": "Fim do prazo das propostas para o trabalho social nos córregos Terra Vermelha e Toucinheiro.",
+    "url": "https://pncp.gov.br/app/editais/18715383000140/2026/939"
+   }
+  ],
+  "previa": "1-1itz9uu"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-840-5-milhoes-em-compras-64-em-limpeza",
+  "publicada": "2026-12-27",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 840,5 milhões em compras, 64% em limpeza urbana",
+   "resumo": "Foram 102 licitações e contratações de 7/11 a 27/12. A maior é a coleta de lixo domiciliar, com teto de R$ 485,4 milhões em três lotes e propostas até 5 de janeiro.",
+   "porque": "É o contrato que toca todas as casas da cidade. Até ele ser assinado, a SLU usa um contrato emergencial de R$ 45,7 milhões.",
+   "doc": "Compras da SLU no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=16673998000125",
+   "docs": [],
+   "data": "2026-12-27"
+  },
+  "fatos": [],
+  "previa": "1-1xh0vjo"
  }
 ]
