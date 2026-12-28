@@ -865,5 +865,44 @@
   },
   "fatos": [],
   "previa": "1-1493xfr"
+ },
+ {
+  "endereco": "cesta-nas-ferias-pode-ser-retirada-ate-4-de-janeiro",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Cesta nas Férias pode ser retirada até 4 de janeiro",
+   "resumo": "O prazo acabava hoje e foi ampliado para quem consultou o voucher até 28/12. O benefício é para alunos da rede municipal e das creches parceiras, com CadÚnico atualizado até 7 de agosto e renda de até R$ 218 por pessoa.",
+   "angulo": "A retirada é em supermercados credenciados, com documento com foto e o número do voucher. Em julho, 81% dos vouchers foram usados.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/bh/cesta-nas-ferias-prazo-para-retirada-termina-nesta-segunda-em-bh/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-04",
+    "texto": "Último dia para retirar a Cesta nas Férias, para quem consultou o voucher até 28/12.",
+    "url": "https://bhaz.com.br/noticias/bh/cesta-nas-ferias-prazo-para-retirada-termina-nesta-segunda-em-bh/"
+   }
+  ],
+  "previa": "1-10ue3f8"
+ },
+ {
+  "endereco": "viaduto-na-lagoinha-tera-apoio-para-entregadores-e-motoristas",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Viaduto na Lagoinha terá apoio para entregadores e motoristas",
+   "resumo": "O prefeito Álvaro Damião anunciou o projeto Para Aqui, com banheiro, lugar para esquentar marmita e vaga coberta para carro e moto. O primeiro fica sob o Viaduto Nansen Araújo, que já tem tapumes. Taxistas também poderão usar.",
+   "angulo": "Custo, data de abertura e quem vai cuidar do espaço ainda não foram divulgados.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/28/para-aqui-bh-cria-ponto-de-apoio-para-entregadores-motoristas-de-aplicativo-e-taxistas",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-nwf12o"
  }
 ]
