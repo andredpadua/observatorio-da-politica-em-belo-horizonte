@@ -174,7 +174,7 @@
   "edicao": {
    "tag": "Serviços e obras",
    "titulo": "Prefeitura anuncia redução e congelamento da tarifa de ônibus",
-   "resumo": "A mudança vale a partir de janeiro. A passagem das linhas alimentadoras, que levam até as estações, cai para R$ 3 em 1º/1/2027.",
+   "resumo": "A mudança vale a partir de janeiro. A passagem das linhas alimentadoras, que levam até as estações, cai para R$ 3 em 2/1/2027.",
    "angulo": "Tarifa menor na catraca costuma vir com subsídio maior no orçamento, que já prevê déficit.",
    "fonte": "Prefeitura de BH",
    "url": "https://prefeitura.pbh.gov.br/noticias/prefeitura-anuncia-reducao-e-congelamento-da-tarifa-do-transporte-coletivo-em-bh-partir-de-janeiro",
@@ -498,7 +498,7 @@
    {
     "tipo": "agenda",
     "data": "2027-01-01",
-    "texto": "Diego Sanches (Solidariedade) e a nova Mesa Diretora tomam posse na Câmara, às 14h. Passagem das alimentadoras cai para R$ 3.",
+    "texto": "Diego Sanches (Solidariedade) e a nova Mesa Diretora tomam posse na Câmara, às 14h.",
     "url": "https://www.otempo.com.br/politica/2026/12/26/mesa-diretora-da-camara-sera-empossada-na-proxima-semana-em-meio-ao-avanco-de-cpis-contra-damiao"
    }
   ],
@@ -690,5 +690,180 @@
   "edicao_de": "2026-12-27",
   "fatos": [],
   "previa": "1-1rzlnzd"
+ },
+ {
+  "endereco": "empresas-contestam-o-edital-do-lixo-e-prefeitura-mantem-as-regras",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Empresas contestam o edital do lixo, e Prefeitura mantém as regras",
+   "resumo": "As contestações tratam da experiência com caminhões a gás, das planilhas de custo e da jornada dos garis. Todas foram rejeitadas. A San Juan diz ter denunciado o caso ao TCE-MG. A SLU afirma que a exigência faz parte da modernização da frota e que o tribunal acompanha o processo.",
+   "angulo": "As propostas serão entregues até 14h de 5 de janeiro, no recesso do Judiciário. O contrato é de 24 meses e pode chegar a dez anos com prorrogações.",
+   "fonte": "O Fator",
+   "url": "https://ofator.com.br/informacao/licitacao-milionaria-do-lixo-de-bh-exige-caminhao-a-gas-e-tera-prazo-encerrado-no-recesso-do-judiciario/",
+   "data": "2026-12-24"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-61fchg"
+ },
+ {
+  "endereco": "leite-em-po-pode-custar-ate-r-20-5-milhoes",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Leite em pó pode custar até R$ 20,5 milhões",
+   "resumo": "O pregão publicado hoje prevê até 1,43 milhão de pacotes de 400 gramas, a R$ 14,38 cada um. As propostas vão até 13 de janeiro.",
+   "angulo": "É registro de preço: a Prefeitura compra conforme a necessidade e pode gastar menos. O valor é o teto do edital.",
+   "fonte": "PNCP",
+   "url": "https://pncp.gov.br/app/editais/18715383000140/2026/989",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-28",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "571 toneladas de leite em pó, a R$ 35,95 o quilo",
+   "resumo": "O edital prevê até 1.429.065 pacotes de 400 gramas de leite integral instantâneo, por R$ 14,38 cada um. O total chega a R$ 20,5 milhões. Peso total e preço por quilo são cálculo do observatório.",
+   "porque": "O termo de referência remete a justificativa das quantidades ao estudo técnico preliminar, que não está entre os arquivos publicados com o edital.",
+   "doc": "Pregão da Prefeitura no PNCP",
+   "url": "https://pncp.gov.br/app/editais/18715383000140/2026/989",
+   "docs": [],
+   "data": "2026-12-28"
+  },
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-13",
+    "texto": "Fim do prazo das propostas para a compra de leite em pó.",
+    "url": "https://pncp.gov.br/app/editais/18715383000140/2026/989"
+   }
+  ],
+  "previa": "1-wbsk6p"
+ },
+ {
+  "endereco": "passagem-de-r-3-nas-alimentadoras-comeca-no-sabado-dia-2",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Passagem de R$ 3 nas alimentadoras começa no sábado, dia 2",
+   "resumo": "A tarifa das linhas que levam às estações cai de R$ 6 para R$ 3. No feriado de 1º de janeiro, o ônibus é gratuito, como em todo domingo e feriado. A gratuidade elevou a média de passageiros nesses dias de 193 mil para 270 mil por mês.",
+   "angulo": "O balanço da Prefeitura não informa quanto custa a catraca livre.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/catraca-livre-aumenta-em-40-o-numero-de-passageiros-que-utilizam-o-transporte-publico",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-sq0mp1"
+ },
+ {
+  "endereco": "novo-presidente-quer-reunioes-da-camara-nas-regionais",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Novo presidente quer reuniões da Câmara nas regionais",
+   "resumo": "Diego Sanches (Solidariedade), eleito por 25 votos a 16 com apoio do prefeito Álvaro Damião (União), toma posse na sexta. Um dos planos dele é levar reuniões oficiais dos vereadores às regionais da cidade.",
+   "angulo": "A Mesa é aliada do prefeito, mas quem não é alinhado a ele tem maioria nas duas CPIs que começam em fevereiro, segundo O Tempo.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/27/novo-presidente-da-cmbh-assume-comando-da-casa-na-sexta-para-bienio-2027-2028",
+   "data": "2026-12-27"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-4aepwx"
+ },
+ {
+  "endereco": "passarela-da-cristiano-machado-com-a-vilarinho-sai-no-inicio",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Passarela da Cristiano Machado com a Vilarinho sai no início de janeiro",
+   "resumo": "A trincheira já começou a ser escavada. Uma passarela provisória deve substituir a atual. As vigas da laje entram em março, e essa etapa deve terminar em setembro.",
+   "angulo": "A previsão de setembro é só da laje. Depois dela, ainda falta escavar o restante.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/obras-da-trincheira-da-cristiano-machado-com-vilarinho-entram-em-nova-fase-com-inicio-das",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-23",
+    "texto": "Trincheira da Vilarinho em nova fase",
+    "url": "https://prefeitura.pbh.gov.br/noticias/obras-da-trincheira-da-cristiano-machado-com-vilarinho-entram-em-nova-fase-com-inicio-das"
+   }
+  ],
+  "previa": "1-1p4cz21"
+ },
+ {
+  "endereco": "volta-do-feriado-br-040-cheia-na-quarta-e-na-quinta",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Volta do feriado: BR-040 cheia na quarta e na quinta",
+   "resumo": "A concessionária do trecho até Juiz de Fora espera mais carros das 6h às 19h em 30/12, das 6h às 18h em 31/12 e das 6h às 22h em 3/1.",
+   "angulo": "Quem puder sair antes das 6h ou à noite foge do maior movimento.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/23/br-040-deve-receber-657-mil-veiculos-no-natal-e-reveillon-veja-horarios-de-maior-movimento",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-4p8vdk"
+ },
+ {
+  "endereco": "fernao-dias-tem-obras-de-hoje-a-quarta-feira",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Fernão Dias tem obras de hoje a quarta-feira",
+   "resumo": "Há reparo de asfalto e tapa-buracos entre Contagem e Extrema e no Contorno de Betim até 30/12, com interdições pontuais.",
+   "angulo": "O retorno do Natal coincide com o primeiro dia de obras.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/23/vai-viajar-no-natal-e-reveillon-confira-onde-tem-obras-e-interdicoes-em-rodovias-de-minas",
+   "data": "2026-12-23"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-30",
+    "texto": "Último dia das obras de asfalto na Fernão Dias nesta semana.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/23/vai-viajar-no-natal-e-reveillon-confira-onde-tem-obras-e-interdicoes-em-rodovias-de-minas"
+   }
+  ],
+  "previa": "1-aafgte"
+ },
+ {
+  "endereco": "confins-tem-pico-de-passageiros-hoje-e-em-4-de-janeiro",
+  "publicada": "2026-12-28",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Confins tem pico de passageiros hoje e em 4 de janeiro",
+   "resumo": "São esperadas cerca de 48 mil pessoas nos dias de maior movimento de retorno. O aeroporto terá 250 voos extras no fim do ano.",
+   "angulo": "Vale chegar com folga: hoje também é dia de estrada cheia na região.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/bh/confins-tera-250-voos-extras-para-atender-passageiros-no-final-de-ano/",
+   "data": "2026-12-25"
+  },
+  "edicao_de": "2026-12-28",
+  "fatos": [],
+  "previa": "1-16ywrcs"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-861-1-milhoes-em-compras-62-em-limpeza",
+  "publicada": "2026-12-28",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 861,1 milhões em compras, 62% em limpeza urbana",
+   "resumo": "Foram 103 licitações e contratações de 8/11 a 28/12. A maior é a coleta de lixo domiciliar, com teto de R$ 485,4 milhões em três lotes e propostas até 5 de janeiro.",
+   "porque": "É o contrato que toca todas as casas da cidade. Até ele ser assinado, a SLU usa um contrato emergencial de R$ 45,7 milhões.",
+   "doc": "Compras da SLU no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=16673998000125",
+   "docs": [],
+   "data": "2026-12-28"
+  },
+  "fatos": [],
+  "previa": "1-1493xfr"
  }
 ]
