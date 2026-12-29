@@ -13,6 +13,7 @@ const BOLSO = {
  "agenda": [
   {"data": "2027-01-02", "rotulo": "2 jan 2027", "evento": "Passagem das linhas alimentadoras cai de R$ 6 para R$ 3.", "fonte": "Prefeitura de BH", "url": "https://prefeitura.pbh.gov.br/noticias/prefeitura-anuncia-reducao-e-congelamento-da-tarifa-do-transporte-coletivo-em-bh-partir-de"},
   {"data": "2027-01-04", "rotulo": "4 jan 2027", "evento": "Bancos começam a aceitar o pagamento do IPVA 2027.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"},
+  {"data": "2027-01-09", "rotulo": "9 jan 2027", "evento": "Ônibus metropolitanos sobem 7,88%, com tarifas de R$ 6,60 a R$ 67,35. O municipal não muda.", "fonte": "O Tempo", "url": "https://www.otempo.com.br/cidades/2026/12/29/passagens-de-onibus-da-grande-bh-sobem-7-88-em-9-de-janeiro-veja-novos-precos"},
   {"data": "2027-01-22", "rotulo": "22 jan 2027", "evento": "Conta de água e esgoto da Copasa sobe 7,74%, em média.", "fonte": "Arsae-MG", "url": "https://www.arsae.mg.gov.br/wp-content/uploads/2026/09/243_2026_aprova_reajuste_anual_copasa_2026_2027.pdf"},
   {"data": "2027-02-15", "rotulo": "15 fev 2027", "evento": "Começam os vencimentos do IPVA 2027, pelo final da placa, em cota única ou três parcelas.", "fonte": "SEF-MG", "url": "https://www.fazenda.mg.gov.br/noticias/2026/2026.12.15_IPVA_2027/"}
  ],
