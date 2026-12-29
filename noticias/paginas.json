@@ -1021,5 +1021,63 @@
   },
   "fatos": [],
   "previa": "1-1pt0cci"
+ },
+ {
+  "endereco": "lixo-se-acumula-em-bairros-de-bh-depois-do-natal",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Lixo se acumula em bairros de BH depois do Natal",
+   "resumo": "Moradores relatam falhas na coleta em bairros como Padre Eustáquio, Colégio Batista, Santa Tereza, Grajaú e Carmo. A SLU fala em atrasos pontuais, por causa do feriado, e disse que a rotina voltaria ainda hoje, com oito caminhões extras.",
+   "angulo": "A empresa contratada foi notificada e pode ser punida, segundo a SLU. A escolha das próximas empresas recebe propostas até 5 de janeiro.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/29/sem-coleta-de-lixo-desde-o-natal-ruas-de-bh-amanhecem-com-acumulo-de-residuos",
+   "data": "2026-12-29",
+   "img": "https://98site-assets.s3.amazonaws.com/wp-content/uploads/2026/12/29102627/Lixo-nas-ruas.jpg",
+   "credito": "Lucas Rage/Rede 98"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-gfwie3"
+ },
+ {
+  "endereco": "iptu-de-bh-deve-subir-5-08-em-2027",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "IPTU de BH deve subir 5,08% em 2027",
+   "resumo": "É a variação do IPCA-E, índice que a lei municipal usa para corrigir o imposto. Quem pagou R$ 1.500 em 2026 passaria a R$ 1.576,20, sem contar desconto.",
+   "angulo": "A Prefeitura ainda não divulgou o desconto à vista nem os vencimentos de 2027. Em 2026, a alta foi de 4,41%, e o desconto, de 7%.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/bh/iptu-de-bh-deve-ficar-mais-caro-em-2027-veja-quanto-o-imposto-deve-subir/",
+   "data": "2026-12-29",
+   "bolso": true
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-ju1n6k"
+ },
+ {
+  "endereco": "construcao-civil-tera-menos-desconto-no-iss",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Construção civil terá menos desconto no ISS",
+   "resumo": "O prefeito Álvaro Damião (União) sancionou a lei que limita quais materiais a construtora pode abater do imposto. Outra lei acaba com a isenção de ISS para quem presta serviço à Prefeitura.",
+   "angulo": "A Prefeitura calcula que deixou de arrecadar até R$ 14 milhões em 2025 com a regra antiga e diz seguir entendimento do STJ.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/29/prefeito-de-bh-sanciona-projetos-que-mudam-calculo-e-revogam-isencao-de-issqn",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Leis do ISS sancionadas",
+    "url": "https://www.otempo.com.br/politica/2026/12/29/prefeito-de-bh-sanciona-projetos-que-mudam-calculo-e-revogam-isencao-de-issqn"
+   }
+  ],
+  "previa": "1-9gd694"
  }
 ]
