@@ -904,5 +904,122 @@
   "edicao_de": "2026-12-28",
   "fatos": [],
   "previa": "1-nwf12o"
+ },
+ {
+  "endereco": "ar-condicionado-do-onibus-sera-medido-tambem-nos-corredores",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ar-condicionado do ônibus será medido também nos corredores",
+   "resumo": "Fiscais vão medir a temperatura em 20 vias, como Amazonas, Cristiano Machado e Anel Rodoviário. O padrão é 22°C, com máximo de 25°C. Com 34°C ou mais na rua, vale uma diferença de 8°C.",
+   "angulo": "O ar ligado é condição para a empresa receber o subsídio da Prefeitura. A medição antes ficava na área da Contorno, no fim da viagem e nas estações.",
+   "fonte": "Rede 98",
+   "url": "https://rede98.com.br/noticias/minas-gerais/com-onda-de-calor-fiscalizacao-de-ar-condicionado-de-onibus-e-ampliada-em-bh/",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-29",
+    "texto": "Ar-condicionado dos ônibus",
+    "url": "https://rede98.com.br/noticias/minas-gerais/com-onda-de-calor-fiscalizacao-de-ar-condicionado-de-onibus-e-ampliada-em-bh/"
+   }
+  ],
+  "previa": "1-4oimo"
+ },
+ {
+  "endereco": "onibus-metropolitano-sobe-7-88-em-9-de-janeiro",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Ônibus metropolitano sobe 7,88% em 9 de janeiro",
+   "resumo": "A decisão é do governo do estado e vale para as linhas que ligam BH às cidades vizinhas. As tarifas vão de R$ 6,60 a R$ 67,35.",
+   "angulo": "O ônibus municipal não muda: R$ 6,25, e R$ 3 nas alimentadoras a partir de sábado.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/29/passagens-de-onibus-da-grande-bh-sobem-7-88-em-9-de-janeiro-veja-novos-precos",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-09",
+    "texto": "Passagens dos ônibus metropolitanos sobem 7,88%.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/29/passagens-de-onibus-da-grande-bh-sobem-7-88-em-9-de-janeiro-veja-novos-precos"
+   }
+  ],
+  "previa": "1-1nwhwpo"
+ },
+ {
+  "endereco": "consumo-de-agua-sobe-quase-50-e-falta-agua-no-jonas-veiga",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Consumo de água sobe quase 50% e falta água no Jonas Veiga",
+   "resumo": "A Copasa diz que opera no limite e levou de 30 para 57 os caminhões-pipa na região metropolitana. Não há prazo para tudo se normalizar.",
+   "angulo": "Partes altas e pontas da rede sofrem primeiro. O telefone para reclamar é 0800 0300 115.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/28/calor-em-bh-consumo-de-agua-dispara-quase-50-e-moradores-sofrem-com-desabastecimento",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1xwnpl3"
+ },
+ {
+  "endereco": "guarda-municipal-tera-acesso-a-sistemas-da-policia",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Guarda Municipal terá acesso a sistemas da polícia",
+   "resumo": "O acordo com o estado, assinado ontem, vale por cinco anos. A Guarda poderá consultar ocorrências e o sistema que despacha viaturas. O uso começa no primeiro semestre de 2027.",
+   "angulo": "Não há repasse de dinheiro. Cada guarda terá senha própria, e os acessos poderão ser auditados.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/28/guarda-municipal-de-bh-passa-a-ter-acesso-a-sistemas-de-seguranca-do-estado-apos-acordo",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [],
+  "previa": "1-1fab2y7"
+ },
+ {
+  "endereco": "avenida-entre-o-belvedere-e-nova-lima-vai-a-licitacao",
+  "publicada": "2026-12-29",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Avenida entre o Belvedere e Nova Lima vai a licitação",
+   "resumo": "Nova Lima estima gastar R$ 296,2 milhões numa via de 3,7 km entre a BR-356 e o Jardim da Torre, com viadutos e túnel. A disputa é em 25 de fevereiro, e a obra leva 24 meses.",
+   "angulo": "A Prefeitura de BH já autorizou o uso de 13 terrenos na capital, mas faltam acordo específico e licenças.",
+   "fonte": "O Fator",
+   "url": "https://ofator.com.br/informacao/nova-lima-abre-licitacao-de-r-296-milhoes-para-avenida-que-promete-aliviar-o-transito-na-divisa-com-bh/",
+   "data": "2026-12-28"
+  },
+  "edicao_de": "2026-12-29",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-02-25",
+    "texto": "Disputa pela obra da avenida entre o Belvedere e Nova Lima.",
+    "url": "https://ofator.com.br/informacao/nova-lima-abre-licitacao-de-r-296-milhoes-para-avenida-que-promete-aliviar-o-transito-na-divisa-com-bh/"
+   }
+  ],
+  "previa": "1-17ib6ee"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-865-6-milhoes-em-compras-62-em-limpeza",
+  "publicada": "2026-12-29",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 865,6 milhões em compras, 62% em limpeza urbana",
+   "resumo": "Foram 105 licitações e contratações de 9/11 a 29/12. A maior é a coleta de lixo domiciliar, com teto de R$ 485,4 milhões em três lotes e propostas até 5 de janeiro.",
+   "porque": "É o contrato que toca todas as casas da cidade. Até ele ser assinado, a SLU usa um contrato emergencial de R$ 45,7 milhões.",
+   "doc": "Compras da SLU no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=16673998000125",
+   "docs": [],
+   "data": "2026-12-29"
+  },
+  "fatos": [],
+  "previa": "1-1pt0cci"
  }
 ]
