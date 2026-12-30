@@ -1229,5 +1229,101 @@
   },
   "fatos": [],
   "previa": "1-t3hfu5"
+ },
+ {
+  "endereco": "orcamento-de-2027-e-sancionado-com-rombo-de-r-752-milhoes",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Orçamento de 2027 é sancionado com rombo de R$ 752 milhões",
+   "resumo": "O prefeito Álvaro Damião (União) sancionou a lei, que prevê despesa de R$ 26,7 bilhões e receita de cerca de R$ 26 bilhões. A maior fatia, R$ 7,7 bilhões, vai para o Fundo Municipal de Saúde.",
+   "angulo": "O rombo previsto para 2026 era maior, de R$ 787 milhões. A conta só fecha com corte, sobra de caixa ou empréstimo.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/30/prefeito-de-bh-sanciona-orcamento-de-2027-com-deficit-acima-de-r-752-milhoes",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "situacao": {
+   "projeto": "Orçamento de 2027",
+   "texto": "Sancionado pelo prefeito e publicado em 30/12",
+   "data": "2026-12-30"
+  },
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Orçamento sancionado",
+    "url": "https://www.otempo.com.br/politica/2026/12/30/prefeito-de-bh-sanciona-orcamento-de-2027-com-deficit-acima-de-r-752-milhoes"
+   }
+  ],
+  "previa": "1-9uh0zl"
+ },
+ {
+  "endereco": "bh-reserva-r-400-mil-para-20-km-de-faixas-de-moto",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "BH reserva R$ 400 mil para 20 km de faixas de moto",
+   "resumo": "A meta é chegar a 60 km até 2029. O primeiro trecho será na Via Expressa, do viaduto Itamar Franco à divisa com Contagem.",
+   "angulo": "A pintura depende de recapear trechos da via e trocar as defensas metálicas, obra adiada para o início de 2027.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/30/pbh-preve-r-400-mil-para-20-km-de-motofaixas-em-2027",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [],
+  "previa": "1-1glizeu"
+ },
+ {
+  "endereco": "ambev-vai-pagar-r-2-2-milhoes-para-patrocinar-o-carnaval",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Ambev vai pagar R$ 2,2 milhões para patrocinar o Carnaval",
+   "resumo": "A Prefeitura confirmou o resultado no Diário Oficial. As outras três cotas principais não tiveram proposta. O Carnaval oficial vai de 23 de janeiro a 14 de fevereiro.",
+   "angulo": "A ajuda prevista para 107 blocos é de R$ 3,7 milhões, mais do que o patrocínio fechado até agora.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/carnaval/2027/2026/12/30/apos-desistencia-da-heineken-pbh-confirma-patrocinio-da-ambev-para-o-carnaval-2027",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-23",
+    "texto": "Começa o Carnaval oficial de BH, até 14 de fevereiro.",
+    "url": "https://www.otempo.com.br/carnaval/2027/2026/12/30/apos-desistencia-da-heineken-pbh-confirma-patrocinio-da-ambev-para-o-carnaval-2027"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Patrocínio do Carnaval",
+    "url": "https://www.otempo.com.br/carnaval/2027/2026/12/30/apos-desistencia-da-heineken-pbh-confirma-patrocinio-da-ambev-para-o-carnaval-2027"
+   }
+  ],
+  "previa": "1-113b004"
+ },
+ {
+  "endereco": "edital-da-r-600-mil-a-projetos-na-praca-da-estacao",
+  "publicada": "2026-12-30",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Edital dá R$ 600 mil a projetos na Praça da Estação",
+   "resumo": "São até R$ 50 mil para espaços e grupos que já atuam na Zona Cultural e até R$ 25 mil para programação artística. A inscrição é gratuita, pelo Mapa Cultural BH, até as 17h de 1º de março.",
+   "angulo": "Podem concorrer pessoas físicas e entidades culturais sem fins lucrativos.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/edital-destina-recursos-para-projetos-na-zona-cultural-praca-da-estacao",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-30",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-03-01",
+    "texto": "Fim das inscrições no edital da Zona Cultural Praça da Estação, às 17h.",
+    "url": "https://prefeitura.pbh.gov.br/noticias/edital-destina-recursos-para-projetos-na-zona-cultural-praca-da-estacao"
+   }
+  ],
+  "previa": "1-zhixp1"
  }
 ]
