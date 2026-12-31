@@ -1325,5 +1325,173 @@
    }
   ],
   "previa": "1-zhixp1"
+ },
+ {
+  "endereco": "calor-leva-468-atendimentos-as-upas",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Calor leva 468 atendimentos às UPAs",
+   "resumo": "São casos com possível relação com as altas temperaturas, de 1º a 26 de dezembro. A alta é de cerca de 10% sobre o mesmo período de 2025, segundo a Secretaria de Saúde.",
+   "angulo": "As UPAs seguem abertas 24 horas no feriado, enquanto os centros de saúde fecham. A procura tende a se concentrar nelas.",
+   "fonte": "Hoje em Dia",
+   "url": "https://www.hojeemdia.com.br/minas/calor-o-aumenta-busca-por-socorro-nas-upas-de-bh-quase-500-atendimentos-em-menos-de-1-mes-1.1146098",
+   "data": "2026-12-29"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-kkuu3f"
+ },
+ {
+  "endereco": "alerta-vermelho-de-calor-vai-ate-sabado-a-noite",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta vermelho de calor vai até sábado à noite",
+   "resumo": "O Inmet prorrogou o aviso, que terminaria ontem, até as 23h59 de 2 de janeiro. BH está entre os 787 municípios mineiros em alerta.",
+   "angulo": "O calor é perigoso para idosos, crianças e quem trabalha na rua. Tontura, náusea e dor de cabeça forte pedem atendimento.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-02",
+    "texto": "Fim previsto do alerta vermelho de calor, às 23h59.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/30/inmet-estende-alerta-de-onda-de-calor-em-minas-e-estado-pode-ter-sete-dias-de-temperaturas-extremas"
+   }
+  ],
+  "previa": "1-5ho3hr"
+ },
+ {
+  "endereco": "prefeitura-nao-emite-guia-de-pagamento-hoje",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Prefeitura não emite guia de pagamento hoje",
+   "resumo": "O sistema para durante todo o dia por causa do fechamento do balanço dos bancos e volta amanhã. Vale para tributos, taxas e multas municipais.",
+   "angulo": "Quem pagar no feriado não terá juros: a compensação ocorre na segunda, dia 4, segundo a Secretaria de Fazenda.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/emissao-de-guias-pelo-portal-da-pbh-sera-interrompida-nesta-quinta-feira-31",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2026-12-31",
+    "texto": "Prefeitura não emite guias de pagamento. Centros de saúde abrem só até o meio-dia.",
+    "url": "https://prefeitura.pbh.gov.br/noticias/emissao-de-guias-pelo-portal-da-pbh-sera-interrompida-nesta-quinta-feira-31"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Guias suspensas em 31/12",
+    "url": "https://prefeitura.pbh.gov.br/noticias/emissao-de-guias-pelo-portal-da-pbh-sera-interrompida-nesta-quinta-feira-31"
+   }
+  ],
+  "previa": "1-1ifdo7p"
+ },
+ {
+  "endereco": "centros-de-saude-fecham-ao-meio-dia-e-so-voltam-na-segunda",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Centros de saúde fecham ao meio-dia e só voltam na segunda",
+   "resumo": "Hoje eles atendem das 7h às 12h. UPAs e Samu funcionam 24 horas. Não há coleta de lixo amanhã, e ela volta no sábado, dia 2.",
+   "angulo": "Quem precisa de remédio de uso contínuo tem só a manhã de hoje para buscar no posto.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/confira-o-funcionamento-da-pbh-no-recesso-de-ano-novo",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-01",
+    "texto": "Ônibus municipais de graça e sem coleta de lixo.",
+    "url": "https://prefeitura.pbh.gov.br/noticias/confira-o-funcionamento-da-pbh-no-recesso-de-ano-novo"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-30",
+    "texto": "Serviços no Ano-Novo",
+    "url": "https://prefeitura.pbh.gov.br/noticias/confira-o-funcionamento-da-pbh-no-recesso-de-ano-novo"
+   }
+  ],
+  "previa": "1-1lmh9f6"
+ },
+ {
+  "endereco": "orla-da-pampulha-fecha-para-carros-as-17h",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Orla da Pampulha fecha para carros às 17h",
+   "resumo": "O trecho da Avenida Otacílio Negrão de Lima entre as rotatórias das avenidas Dom Orione e Cremona é interditado para a festa da virada. Sete linhas de ônibus têm viagens reforçadas: 51, 63, 5104, 5106, 5250, 5401 e 6350.",
+   "angulo": "O ônibus municipal é de graça a partir de 0h01 de sexta. A linha 5106 muda de trajeto.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/operacao-de-transito-para-o-evento-virada-da-pampulha",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-13amzq8"
+ },
+ {
+  "endereco": "taquaril-recebe-caminhoes-pipa-depois-de-falhas-na-agua",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Demandas da população",
+   "titulo": "Taquaril recebe caminhões-pipa depois de falhas na água",
+   "resumo": "A Copasa diz que interferências irregulares no Reservatório Castanheira afetaram o bairro. O reservatório voltou a funcionar, e a normalização era prevista para ontem. Um registro danificado será trocado.",
+   "angulo": "Quem continuar sem água deve registrar o caso na Copasa e guardar o protocolo.",
+   "fonte": "Copasa",
+   "url": "https://news.copasa.com.br/com-producao-recorde-de-agua-tratada-copasa-intensifica-acoes-para-melhorar-o-abastecimento-na-grande-bh/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [],
+  "previa": "1-1ahrjnv"
+ },
+ {
+  "endereco": "consultoria-para-acompanhar-obras-pode-custar-r-25-7-milhoes",
+  "publicada": "2026-12-31",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Consultoria para acompanhar obras pode custar R$ 25,7 milhões",
+   "resumo": "A Prefeitura abriu concorrência para contratar apoio técnico na fiscalização e no gerenciamento de projetos, obras e serviços. As propostas vão até 26 de fevereiro.",
+   "angulo": "É a quinta maior compra publicada pela Prefeitura desde 11 de novembro. O valor é o estimado no edital e pode cair na disputa.",
+   "fonte": "Compras públicas (PNCP)",
+   "url": "https://pncp.gov.br/app/editais/18715383000140/2026/1000",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2026-12-31",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-02-26",
+    "texto": "Fim do prazo das propostas para a consultoria de fiscalização de obras.",
+    "url": "https://pncp.gov.br/app/editais/18715383000140/2026/1000"
+   }
+  ],
+  "previa": "1-19jk7uc"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-776-8-milhoes-em-compras-69-em-limpeza",
+  "publicada": "2026-12-31",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 776,8 milhões em compras, 69% em limpeza urbana",
+   "resumo": "São 118 processos entre 11 de novembro e 31 de dezembro. A limpeza urbana responde por R$ 535,4 milhões, quase tudo na disputa da coleta de lixo.",
+   "porque": "É o contrato que toca todas as casas da cidade. Até ele ser assinado, a SLU usa um contrato emergencial de R$ 45,7 milhões.",
+   "doc": "Compras da SLU no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=16673998000125",
+   "docs": [],
+   "data": "2026-12-31"
+  },
+  "fatos": [],
+  "previa": "1-h992yq"
  }
 ]
