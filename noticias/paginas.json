@@ -1541,5 +1541,195 @@
   "edicao_de": "2026-12-31",
   "fatos": [],
   "previa": "1-18ke8vp"
+ },
+ {
+  "endereco": "diego-sanches-assume-a-presidencia-as-14h",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Diego Sanches assume a presidência às 14h",
+   "resumo": "Ele fica no cargo em 2027 e 2028, no lugar de Juliano Lopes (Podemos). Helinho da Farmácia (PSD) e Janaína Cardoso (União) são os vices, e Loíde Gonçalves (MDB) comanda a Secretaria-Geral.",
+   "angulo": "A composição das comissões será o primeiro teste. Vereadores de esquerda criticam a de Legislação e Justiça, por onde passam os projetos.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2026/12/31/diego-sanches-assume-presidencia-da-camara-de-bh-e-tera-desafio-de-pacificar-vereadores",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-2ienyx"
+ },
+ {
+  "endereco": "quatro-em-cada-dez-leis-de-2026-sao-de-nomes-e-homenagens",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Quatro em cada dez leis de 2026 são de nomes e homenagens",
+   "resumo": "O Estado de Minas classificou as 248 leis sancionadas no ano, e 97 entram nesse grupo. Só as que dão nome a ruas e espaços públicos são 62. Educação teve 16, e saúde, 15.",
+   "angulo": "O total cresceu 85% sobre 2025. Mais lei não quer dizer mais mudança na vida de quem mora na cidade.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/politica/2027/01/7561863-camara-de-bh-quatro-em-cada-dez-leis-tratam-de-nomes-datas-e-homenagens.html",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1jt72sh"
+ },
+ {
+  "endereco": "contrato-do-lixo-exige-caminhao-a-gas-e-empresas-reclamam",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "Contrato do lixo exige caminhão a gás, e empresas reclamam",
+   "resumo": "A Prefeitura rejeitou nove recursos contra o edital de R$ 485,4 milhões por dois anos. Para concorrer, a empresa precisa provar que já operou de dois a quatro caminhões a gás, conforme o lote.",
+   "angulo": "As propostas vão até as 14h de terça, dia 5. São três lotes, e cada empresa só leva um: com menos de três habilitadas, algum fica sem vencedor.",
+   "fonte": "O Fator",
+   "url": "https://ofator.com.br/informacao/pbh-rejeita-nove-recursos-e-deve-reduzir-disputa-pela-licitacao-de-r-485-milhoes-da-coleta-de-lixo/",
+   "data": "2026-12-30"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-05",
+    "texto": "Fim do prazo das propostas para a coleta de lixo domiciliar, às 14h.",
+    "url": "https://ofator.com.br/informacao/pbh-rejeita-nove-recursos-e-deve-reduzir-disputa-pela-licitacao-de-r-485-milhoes-da-coleta-de-lixo/"
+   }
+  ],
+  "previa": "1-911ydx"
+ },
+ {
+  "endereco": "saude-nomeia-123-aprovados-em-concurso",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Saúde nomeia 123 aprovados em concurso",
+   "resumo": "São 62 técnicos em enfermagem, 31 psicólogos, 19 médicos, 10 nutricionistas e um técnico em prótese dentária. O concurso chega a 578 nomeados.",
+   "angulo": "Nomear não é começar a atender. O prazo para tomar posse é de 20 dias corridos, a partir do primeiro dia útil depois da publicação.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/mais-profissionais-passam-integrar-rede-municipal-de-saude-de-belo-horizonte",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "123 nomeados na saúde",
+    "url": "https://prefeitura.pbh.gov.br/noticias/mais-profissionais-passam-integrar-rede-municipal-de-saude-de-belo-horizonte"
+   }
+  ],
+  "previa": "1-nhy088"
+ },
+ {
+  "endereco": "carnaval-cadastro-de-ambulantes-abre-na-terca",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Carnaval: cadastro de ambulantes abre na terça",
+   "resumo": "São 12 mil credenciais. Nos dias 5 e 6, só se inscrevem caixeiros já cadastrados e pessoas com deficiência. De 7 a 12 de janeiro, vale para todos, no site ambulantesbh.com.br.",
+   "angulo": "É preciso ter 18 anos e morar em BH. O cadastro pode fechar antes se as vagas acabarem.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/cadastro-de-ambulantes-para-o-carnaval-de-bh-comeca-na-terca-feira-5",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-05",
+    "texto": "Abre o cadastro de ambulantes do Carnaval, primeiro para caixeiros cadastrados e pessoas com deficiência. Para todos, de 7 a 12 de janeiro.",
+    "url": "https://prefeitura.pbh.gov.br/noticias/cadastro-de-ambulantes-para-o-carnaval-de-bh-comeca-na-terca-feira-5"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-01-18",
+    "texto": "Começa a retirada das credenciais de ambulante no Expominas, até 23 de janeiro.",
+    "url": "https://prefeitura.pbh.gov.br/noticias/cadastro-de-ambulantes-para-o-carnaval-de-bh-comeca-na-terca-feira-5"
+   },
+   {
+    "tipo": "prefeitura",
+    "data": "2026-12-31",
+    "texto": "Ambulantes do Carnaval",
+    "url": "https://prefeitura.pbh.gov.br/noticias/cadastro-de-ambulantes-para-o-carnaval-de-bh-comeca-na-terca-feira-5"
+   }
+  ],
+  "previa": "1-1901u4x"
+ },
+ {
+  "endereco": "feira-hippie-de-carnaval-aceita-cadastro-ate-10-de-janeiro",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Prefeitura",
+   "titulo": "Feira Hippie de Carnaval aceita cadastro até 10 de janeiro",
+   "resumo": "A edição especial será em 7 de fevereiro. O prazo, que terminou em 27 de dezembro, foi reaberto a pedido dos feirantes.",
+   "angulo": "Barracas de comida e de artes plásticas não precisam se cadastrar. Para os outros setores, o lugar da barraca muda.",
+   "fonte": "Prefeitura de BH",
+   "url": "https://prefeitura.pbh.gov.br/noticias/prazo-para-cadastro-de-expositores-da-feira-hippie-no-carnaval-2027-e-prorrogado-ate-10-de",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-10",
+    "texto": "Último dia do cadastro para a Feira Hippie de Carnaval.",
+    "url": "https://prefeitura.pbh.gov.br/noticias/prazo-para-cadastro-de-expositores-da-feira-hippie-no-carnaval-2027-e-prorrogado-ate-10-de"
+   },
+   {
+    "tipo": "agenda",
+    "data": "2027-02-07",
+    "texto": "Edição de Carnaval da Feira Hippie.",
+    "url": "https://prefeitura.pbh.gov.br/noticias/prazo-para-cadastro-de-expositores-da-feira-hippie-no-carnaval-2027-e-prorrogado-ate-10-de"
+   }
+  ],
+  "previa": "1-1yfdmvs"
+ },
+ {
+  "endereco": "calor-segue-ate-amanha-e-a-chuva-so-chega-no-domingo",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Calor segue até amanhã, e a chuva só chega no domingo",
+   "resumo": "A máxima de hoje fica entre 33°C e 34°C, com umidade perto de 30% à tarde. O alerta vermelho de calor do Inmet termina no sábado à noite.",
+   "angulo": "A chuva pode vir com raios, vento forte e granizo. Em emergência, ligue 199, da Defesa Civil.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2027/1/1/chuva-deve-voltar-hoje-em-mg-veja-previsao-do-tempo-para-esta-sexta",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1aa5q4c"
+ },
+ {
+  "endereco": "hemominas-abre-amanha-das-7h-as-12h",
+  "publicada": "2027-01-01",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Hemominas abre amanhã, das 7h às 12h",
+   "resumo": "O hemocentro de BH fecha hoje e atende no sábado. No Estado, só ele e o de Juiz de Fora recebem doadores nesse dia.",
+   "angulo": "O agendamento é pela internet ou pelo aplicativo MGapp.",
+   "fonte": "Diário de Contagem",
+   "url": "https://www.diariodecontagem.com.br/Materia/21289/17/hemominas-muda-horarios-na-quinta-e-fecha-na-sexta-feira-11/",
+   "data": "2026-12-31"
+  },
+  "edicao_de": "2027-01-01",
+  "fatos": [],
+  "previa": "1-1p0ondl"
+ },
+ {
+  "endereco": "prefeitura-publicou-r-774-3-milhoes-em-compras-69-em-limpeza",
+  "publicada": "2027-01-01",
+  "apuracao": {
+   "eixo": "Dinheiro público",
+   "titulo": "Prefeitura publicou R$ 774,3 milhões em compras, 69% em limpeza urbana",
+   "resumo": "São 112 processos entre 12 de novembro e 1º de janeiro. A limpeza urbana responde por R$ 535 milhões, quase tudo na disputa da coleta de lixo.",
+   "porque": "É o contrato que toca todas as casas da cidade. Até ele ser assinado, a SLU usa um contrato emergencial de R$ 45,7 milhões.",
+   "doc": "Compras da SLU no PNCP",
+   "url": "https://pncp.gov.br/app/editais?q=&orgaos=16673998000125",
+   "docs": [],
+   "data": "2027-01-01"
+  },
+  "fatos": [],
+  "previa": "1-1gdqsnd"
  }
 ]
