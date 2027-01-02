@@ -1778,7 +1778,7 @@
   "edicao": {
    "tag": "Câmara",
    "titulo": "Aliado do prefeito, Diego Sanches comanda a Câmara até 2028",
-   "resumo": "A posse foi marcada para as 14h de hoje. Ele foi vice-líder do governo Damião até novembro e venceu a eleição por 25 votos a 16. Os dois pedidos de impeachment contra o prefeito já foram arquivados pelo comando da Casa.",
+   "resumo": "A posse foi marcada para as 14h de hoje. Ele foi vice-líder do governo Damião até novembro e venceu a eleição por 25 votos a 16. O jornal dizia que os dois pedidos de impeachment contra o prefeito estavam arquivados; no dia 2, informou que eles dependem de parecer da Procuradoria da Casa.",
    "angulo": "Duas CPIs que investigam a Prefeitura, a da Educação e a das Emendas, vão correr na gestão dele. O ritmo delas mostrará a independência da Câmara.",
    "fonte": "Estado de Minas",
    "url": "https://www.em.com.br/politica/2027/01/7562077-aliado-de-damiao-assume-cmbh-em-meio-a-cpi-e-pressao-da-oposicao.html",
@@ -1794,7 +1794,7 @@
   "edicao": {
    "tag": "Serviços e obras",
    "titulo": "Falha elétrica afeta a água em 94 bairros",
-   "resumo": "Uma subestação do Sistema Rio das Velhas parou na madrugada de sexta. A Copasa previa o começo da volta para a madrugada de hoje. Estão na lista Taquaril, Sagrada Família, Planalto, São Gabriel, Cidade Nova e Floramar.",
+   "resumo": "Uma subestação do Sistema Rio das Velhas parou na madrugada de sexta. A Copasa diz que a falha foi resolvida e que os reservatórios recuperaram o nível. Estavam na lista Taquaril, Sagrada Família, Planalto, São Gabriel, Cidade Nova e Floramar.",
    "angulo": "As partes altas e as pontas da rede demoram mais a receber água. A falha também atingiu Santa Luzia e Sabará, e o consumo segue alto por causa do calor.",
    "fonte": "Copasa",
    "url": "https://news.copasa.com.br/falha-eletrica-no-sistema-produtor-rio-das-velhas-afeta-abastecimento-de-agua-em-belo-horizonte-santa-luzia-e-sabara/",
@@ -1897,5 +1897,44 @@
    }
   ],
   "previa": "1-bh6uto"
+ },
+ {
+  "endereco": "copasa-promete-agua-normal-na-grande-bh-ate-amanha",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Copasa promete água normal na Grande BH até amanhã",
+   "resumo": "O diretor de Operações, Herbert Dantas, disse hoje à TV Globo que os clientes afetados caíram de cerca de 5% para 1,5%. A frota de caminhões-pipa quase dobrou, e a empresa descarta racionamento por enquanto.",
+   "angulo": "A falta de água vem desde a semana do Natal. A Copasa aponta bombas e canos no limite, e as obras para aumentar a capacidade ficam para este ano.",
+   "fonte": "BHAZ",
+   "url": "https://bhaz.com.br/noticias/minas-gerais/copasa-afirma-normalizar-abastecimento-na-grande-bh-ate-este-domingo/",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Prazo dado pela Copasa para normalizar a água na Grande BH.",
+    "url": "https://bhaz.com.br/noticias/minas-gerais/copasa-afirma-normalizar-abastecimento-na-grande-bh-ate-este-domingo/"
+   }
+  ],
+  "previa": "1-1rkc2yj"
+ },
+ {
+  "endereco": "pedidos-de-cassacao-do-prefeito-esperam-parecer",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Pedidos de cassação do prefeito esperam parecer",
+   "resumo": "O novo presidente da Câmara, Diego Sanches (Solidariedade), diz que o andamento depende da Procuradoria da Casa. Álvaro Damião (União) chamou de políticos os dois pedidos e as duas CPIs e citou a eleição de 2028.",
+   "angulo": "Pedro Patrus (PT) aponta falta de resposta a vereadores. Pablo Almeida (PL) aponta irregularidade no uso do dinheiro da saúde. Abrir um processo exige 21 dos 41 votos.",
+   "fonte": "Estado de Minas",
+   "url": "https://www.em.com.br/politica/2027/01/7562212-damiao-minimiza-cpi-e-pedido-de-impeachment.html",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-vuz0ns"
  }
 ]
