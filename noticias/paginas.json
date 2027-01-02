@@ -1723,12 +1723,12 @@
   "apuracao": {
    "eixo": "Dinheiro público",
    "titulo": "Prefeitura publicou R$ 774,3 milhões em compras, 69% em limpeza urbana",
-   "resumo": "São 112 processos entre 12 de novembro e 1º de janeiro. A limpeza urbana responde por R$ 535 milhões, quase tudo na disputa da coleta de lixo.",
+   "resumo": "São 109 processos entre 13 de novembro e 2 de janeiro. A limpeza urbana responde por R$ 535 milhões, quase tudo na disputa da coleta de lixo.",
    "porque": "É o contrato que toca todas as casas da cidade. Até ele ser assinado, a SLU usa um contrato emergencial de R$ 45,7 milhões.",
    "doc": "Compras da SLU no PNCP",
    "url": "https://pncp.gov.br/app/editais?q=&orgaos=16673998000125",
    "docs": [],
-   "data": "2027-01-01"
+   "data": "2027-01-02"
   },
   "fatos": [],
   "previa": "1-1gdqsnd"
@@ -1787,5 +1787,115 @@
   "edicao_de": "2027-01-01",
   "fatos": [],
   "previa": "1-j01zs7"
+ },
+ {
+  "endereco": "falha-eletrica-afeta-a-agua-em-94-bairros",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Falha elétrica afeta a água em 94 bairros",
+   "resumo": "Uma subestação do Sistema Rio das Velhas parou na madrugada de sexta. A Copasa previa o começo da volta para a madrugada de hoje. Estão na lista Taquaril, Sagrada Família, Planalto, São Gabriel, Cidade Nova e Floramar.",
+   "angulo": "As partes altas e as pontas da rede demoram mais a receber água. A falha também atingiu Santa Luzia e Sabará, e o consumo segue alto por causa do calor.",
+   "fonte": "Copasa",
+   "url": "https://news.copasa.com.br/falha-eletrica-no-sistema-produtor-rio-das-velhas-afeta-abastecimento-de-agua-em-belo-horizonte-santa-luzia-e-sabara/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1r3azq1"
+ },
+ {
+  "endereco": "sanches-assume-a-camara-com-14-dos-41-vereadores-na-posse",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Sanches assume a Câmara com 14 dos 41 vereadores na posse",
+   "resumo": "O novo presidente, do Solidariedade, prometeu portas abertas à Prefeitura e disse que isso não tira a independência da Casa. O prefeito Álvaro Damião (União) participou. Juliano Lopes (Podemos), que deixou o cargo, justificou a ausência com uma viagem.",
+   "angulo": "A eleição terminou em 25 a 16. Sanches começa na segunda conversas individuais com os vereadores, inclusive os que votaram contra.",
+   "fonte": "Rede 98",
+   "url": "https://rede98.com.br/noticias/politica/diego-sanches-toma-posse-como-presidente-camara-de-belo-horizonte/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-z0khlf"
+ },
+ {
+  "endereco": "novo-presidente-diz-que-nao-vai-interferir-nas-cpis",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Câmara",
+   "titulo": "Novo presidente diz que não vai interferir nas CPIs",
+   "resumo": "Uma comissão apura contratos e compras da Secretaria de Educação. A outra, como a Prefeitura cumpre as emendas dos vereadores. Sanches prometeu direito de defesa aos convocados e disse que não antecipará conclusões.",
+   "angulo": "Ele chegou ao cargo com apoio do prefeito, e as duas CPIs investigam a Prefeitura. O prefeito diz que a da Educação servirá para mostrar avanços na área.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/politica/2027/1/1/apoiado-por-damiao-novo-presidente-da-cmbh-diz-que-conduzira-cpis-com-legalidade-e-impessoalidade",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-19kubqf"
+ },
+ {
+  "endereco": "bh-pode-preparar-emprestimo-de-us-76-2-milhoes-com-o-banco",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Dinheiro público",
+   "titulo": "BH pode preparar empréstimo de US$ 76,2 milhões com o Banco dos Brics",
+   "resumo": "A autorização federal foi oficializada em 31/12 e vale por 18 meses. A Prefeitura terá de entrar com pelo menos 20% do total. O dinheiro é para mobilidade e infraestrutura, e a cidade assumiu 22,4 km do Anel Rodoviário.",
+   "angulo": "Autorizar a preparação não é liberar o dinheiro. Faltam a análise da capacidade de pagamento, as garantias e a assinatura do contrato.",
+   "fonte": "Diário do Transporte",
+   "url": "https://diariodotransporte.com.br/2027/01/01/governo-federal-autoriza-preparacao-de-emprestimo-de-us-762-milhoes-do-banco-dos-brics-para-mobilidade-e-obras-em-belo-horizonte-mg/",
+   "data": "2027-01-01"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "prefeitura",
+    "data": "2027-01-01",
+    "texto": "Empréstimo para mobilidade",
+    "url": "https://diariodotransporte.com.br/2027/01/01/governo-federal-autoriza-preparacao-de-emprestimo-de-us-762-milhoes-do-banco-dos-brics-para-mobilidade-e-obras-em-belo-horizonte-mg/"
+   }
+  ],
+  "previa": "1-1jsbjzm"
+ },
+ {
+  "endereco": "alerta-de-calor-da-defesa-civil-termina-hoje",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "Alerta de calor da Defesa Civil termina hoje",
+   "resumo": "A máxima deve chegar a 33°C, com chance de pancadas de chuva, raios e vento a partir da tarde. A temperatura deve começar a cair amanhã.",
+   "angulo": "O alerta de calor do Inmet em vigor hoje já não inclui Minas.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2027/1/2/acabou-a-onda-de-calor-bh-ainda-pode-chegar-aos-33-c-neste-sabado",
+   "data": "2027-01-02"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [],
+  "previa": "1-1avaov2"
+ },
+ {
+  "endereco": "br-040-deve-ficar-cheia-amanha-das-6h-as-22h",
+  "publicada": "2027-01-02",
+  "edicao": {
+   "tag": "Serviços e obras",
+   "titulo": "BR-040 deve ficar cheia amanhã, das 6h às 22h",
+   "resumo": "É o horário de pico previsto pela concessionária para a volta do feriado no trecho entre BH e o Rio. São esperados 657 mil veículos de 23/12 a 4/1.",
+   "angulo": "Sair antes das 6h ou deixar a viagem para segunda ajuda a fugir da fila.",
+   "fonte": "O Tempo",
+   "url": "https://www.otempo.com.br/cidades/2026/12/22/br-040-deve-receber-657-mil-veiculos-entre-o-natal-e-o-ano-novo-veja-os-horarios-de-pico",
+   "data": "2026-12-22"
+  },
+  "edicao_de": "2027-01-02",
+  "fatos": [
+   {
+    "tipo": "agenda",
+    "data": "2027-01-03",
+    "texto": "Pico da volta do feriado na BR-040, das 6h às 22h.",
+    "url": "https://www.otempo.com.br/cidades/2026/12/22/br-040-deve-receber-657-mil-veiculos-entre-o-natal-e-o-ano-novo-veja-os-horarios-de-pico"
+   }
+  ],
+  "previa": "1-bh6uto"
  }
 ]
